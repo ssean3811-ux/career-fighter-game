@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Career Fighter GOD TIER</title>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div id="intro" class="intro">READY</div>
+
+<div class="game">
+
+<div id="particleCanvas"></div>
+
+<div id="banner" class="banner"></div>
+<div id="comboText"></div>
+<div id="flash"></div>
+
+<div class="top-ui">
+<div class="player-info">
+<div class="name">ANICA THE LAWYER</div>
+<div class="score" id="p1Score">0</div>
+<div class="health-bar"><div id="p1Health"></div></div>
+</div>
+
+<div class="player-info">
+<div class="name">JHAZTYNE THE PILOT</div>
+<div class="score" id="p2Score">0</div>
+<div class="health-bar"><div id="p2Health"></div></div>
+</div>
+</div>
+
+<div id="roundText" class="roundText"></div>
+
+<div class="arena">
+<img id="player1" src="lawyer.png" class="fighter glow">
+<img id="player2" src="pilot.png" class="fighter glow">
+</div>
+
+<div class="touch-controls">
+<div>
+<button id="p1Left">L</button>
+<button id="p1Right">R</button>
+<button onclick="attack('p1')">P</button>
+<button onclick="special('p1')">S</button>
+</div>
+
+<div>
+<button id="p2Left">L</button>
+<button id="p2Right">R</button>
+<button onclick="attack('p2')">P</button>
+<button onclick="special('p2')">S</button>
+</div>
+</div>
+
+</div>
+
+<script src="game.js"></script>
+
+</body>
+</html>
